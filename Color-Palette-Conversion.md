@@ -6,7 +6,12 @@ When visualizing the HSV color model as a cone, it is possible to separate the c
 
 ![HSV_cone](https://github.com/user-attachments/assets/0174b408-6631-4d62-ac90-405bca7025e5)
 
-In the context of color palette conversion, I can change the colors in the image by just mapping the values in the Hue channel to a different, user-specified Hue. This enabled me to get results like this:
+In the context of color palette conversion, this opens up some interesting venues:
+
+By first converting the image to grayscale, we can now leverage the information in the Value channel after converting the image from grayscale to HSV - the Value channel gives us information about the brightness of each pixel, and in the context of grayscale images, the only information available in the image are the grayscale intensities.
+
+So, we can create a mapping from the available grayscale intensities to HSV values, with a specific Hue. This is how the Color Palette is created.
+
 
 | **Original Image** | **Green Color Palette (Base Hue=130)** |
 |----------|-----------|
@@ -37,3 +42,16 @@ Sometimes, depending on the Hue Range, we can even get multiple colors per image
 | **Orange Color Palette (Base Hue=20, Hue Range=0)** | **Orange Color Palette (Base Hue=20, Hue Range=50)** |
 |----------|-----------|
 | ![processed](https://github.com/user-attachments/assets/a91bfc27-2394-4cf3-8650-6f34af0404cf) |  ![processed](https://github.com/user-attachments/assets/cb98660c-b1da-47c9-95e4-4707d27463c9) |
+
+
+## Caveats and Limitations
+
+After converting the image to Grayscale we just have information about the brightness of each pixel, but not about how **saturated** it is. But we still have to create an entire Color Palette with Saturation values. Because of this, we have to infer that **brighter pixels** also mean **more saturated pixels**. This leads to some interesting results.
+
+| **Original Image (Credits to [Rapaael Lacoste](https://www.artstation.com/artwork/lx8be5) on Artstation) | Purple Color Palette |
+|-----------------|------------------------|
+| ![rooftops](https://github.com/user-attachments/assets/b8df6324-f7fd-41f8-94e4-d30bb5c087d1) | ![processed](https://github.com/user-attachments/assets/631f0d7a-b1c2-4748-8acb-5e1aa3ef54d1) |
+
+In this example the moon obviously looks terrible. In the original image it is **bright, but NOT saturated**!
+
+To remedy this, it is possible to convert the color palette for the image in RGB mode. But this leads to a different problem: It is now no longer possible to choose what hues to use
