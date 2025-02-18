@@ -109,8 +109,8 @@ With RGB the problem that existed in the image above is now gone. Now the moon i
 
 ## When to use RGB and when to use Grayscale?
 
-Both have their own artistic values. 
+Both have their own artistic value.
 
-The Grayscale version can deal better with wider color palettes, because the saturation values grow along the hues and the brightness, but this also means extrapolating what the saturation for each pixel is, which can lead to issues in images where an object is bright, but not saturated.
+The Grayscale version can deal better with wider color palettes, because the saturation values grow along the hues and the brightness, but this also means guessing what the saturation for each pixel is, which can lead to issues in images where an object is bright, but not saturated.
 
-The RGB version fixes that issue, but usually it doesn't play too well with color palettes that are too large. In my experience, when using the RGB option, it is safer to use ```--hue-range = 0```, or a really, really low value like 5.
+The RGB version fixes the issue of interpolating saturation based on brightness, but usually it doesn't play too well with color palettes with a Hue Range that's too large. In my experience, when using the RGB option, it is safer to use ```--hue-range = 0```, or a really, really low value like 5.
