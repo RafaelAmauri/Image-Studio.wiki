@@ -22,6 +22,6 @@ However, when an RGB image is quantized with, say, ```args.quantize = 3```, then
 
 # Quantization examples
 
-| **Original Image - Grayscale** | **Quantized Image - Grayscale - 16 Colors** | **Quantized Image - Grayscale - 4 Colors** | **Quantized Image - Grayscale - 2 Colors** |
-|----------------------|-------------------------|------------------|--------------------|
-| ![processed](https://github.com/user-attachments/assets/b55ef957-f4ee-4ed7-9535-53c1141b1e22) | ![processed](https://github.com/user-attachments/assets/49f36738-4626-4b16-88f0-47a19134edce) | ![processed](https://github.com/user-attachments/assets/1a0e6ce9-d136-4286-9f78-4771ceec1fb3) | ![processed](https://github.com/user-attachments/assets/2b249a27-f609-4ccd-8f83-0e79b040c97d) |
+| **Original Image - Grayscale** | **Quantized Image - Grayscale - 16 Colors** | **Quantized Image - Grayscale - 4 Colors** | 
+|----------------------|-------------------------|------------------|
+| ![processed](https://github.com/user-attachments/assets/b55ef957-f4ee-4ed7-9535-53c1141b1e22) | ![processed](https://github.com/user-attachments/assets/49f36738-4626-4b16-88f0-47a19134edce) | ![processed](https://github.com/user-attachments/assets/1a0e6ce9-d136-4286-9f78-4771ceec1fb3) |
