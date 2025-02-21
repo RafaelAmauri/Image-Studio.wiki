@@ -1,6 +1,6 @@
 # Color Palette Conversion
 
-The goal of this functionality is to take an image and re-map its colors to a limited, custom palette. I achieve this by working in the HSV color model — where each pixel is defined by its Hue, Saturation, and Value. The beauty of working with HSV is that it separates color information (Hue) from intensity (Value), making it perfect for palette conversion.
+When converting the color palette of an image, the goal is to take an image and re-map its colors to a more limited, custom palette. I achieve this by working in the HSV color model — where each pixel is defined by its Hue, Saturation, and Value. The beauty of working with HSV is that it separates color information (Hue) from intensity (Value), making it perfect for palette conversion.
 
 ## Why HSV?
 
