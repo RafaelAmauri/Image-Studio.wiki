@@ -89,7 +89,7 @@ This happens because in the original image, the darker pixels got assigned a low
 
 After converting the image to Grayscale we just have information about the brightness of each pixel, but not about how **saturated** it is. But we still have to create an entire Color Palette with Saturation values. Because of this, we have to infer that **brighter pixels** also mean **more saturated pixels**. This leads to some interesting results.
 
-| **Original Image (Credits to [Raphael Lacoste](https://www.artstation.com/artwork/lx8be5) on Artstation) | **Purple Color Palette - Grayscale** |
+| **Original Image (Credits to [Raphael Lacoste](https://www.artstation.com/artwork/lx8be5) on Artstation)** | **Purple Color Palette - Grayscale** |
 |-----------------|------------------------|
 | ![rooftops](https://github.com/user-attachments/assets/b8df6324-f7fd-41f8-94e4-d30bb5c087d1) | ![processed](https://github.com/user-attachments/assets/631f0d7a-b1c2-4748-8acb-5e1aa3ef54d1) |
 
@@ -103,9 +103,23 @@ By converting color palettes with RGB we don't have to guess the saturation valu
 
 With RGB the problem that existed in the image above is now gone. Now the moon is **bright**, but **not saturated**, as it should be.
 
-| **Original Image (Credits to [Raphael Lacoste](https://www.artstation.com/artwork/lx8be5) on Artstation) |  **Purple Color Palette - RGB**  |**Purple Color Palette - Grayscale** |
+| **Original Image (Credits to [Raphael Lacoste](https://www.artstation.com/artwork/lx8be5) on Artstation)** |  **Purple Color Palette - RGB**  |**Purple Color Palette - Grayscale** |
 |-----------------|------------------------|------------------------|
 | ![rooftops](https://github.com/user-attachments/assets/b8df6324-f7fd-41f8-94e4-d30bb5c087d1) | ![rgb](https://github.com/user-attachments/assets/3f94ce35-9696-4ea6-b897-51961e50951c) | ![grayscale](https://github.com/user-attachments/assets/631f0d7a-b1c2-4748-8acb-5e1aa3ef54d1) | 
+
+### Here are some more examples of Palette Conversion with RGB:
+
+
+| **Original Image** |  **Purple Color Palette**  |**Green Color Palette** |
+|-----------------|------------------------|------------------------|
+|  ![eiffel](https://github.com/user-attachments/assets/8320e396-abc9-460f-ae0f-d720bfc1f8cd) | ![processed](https://github.com/user-attachments/assets/01a3ba28-5b7e-49d6-bbc2-531b2630438a) | ![processed](https://github.com/user-attachments/assets/43e7d0a2-4365-4be0-95ce-4368a32aebe0)
+
+
+| **Original Image** |  **Red Color Palette**  |**Pink Color Palette** |
+|-----------------|------------------------|------------------------|
+| ![landscape](https://github.com/user-attachments/assets/ce0a4cb8-4331-4d76-b236-4a4a6fabb34a) | ![processed](https://github.com/user-attachments/assets/53f7370d-cbc6-4614-9fbb-7b89af8fd05e) | ![processed](https://github.com/user-attachments/assets/d14f05fe-eb8d-4eb5-9a44-afd8522db9fd) |
+
+
 
 ## When to use RGB and when to use Grayscale?
 
@@ -113,4 +127,4 @@ Both have their own artistic value.
 
 The Grayscale version can deal better with wider color palettes, because the saturation values grow along the hues and the brightness, but this also means guessing what the saturation for each pixel is, which can lead to issues in images where an object is bright, but not saturated.
 
-The RGB version fixes the issue of interpolating saturation based on brightness, but usually it doesn't play too well with color palettes with a Hue Range that's too large. In my experience, when using the RGB option, it is safer to use ```--hue-range = 0```, or a really, really low value like 5.
+The RGB version fixes the issue of interpolating saturation based on brightness, but usually it doesn't play too well with color palettes with a Hue Range that's too large. In my experience, when using the RGB option, it is safer to use ```--hue-range = 0```, or a really, really low value like 10 or 5.
