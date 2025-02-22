@@ -7,3 +7,5 @@ Because working with images can be very visual, I'll do my best to explain some 
 ## Topics
 
 * [[Color Palette Conversion|Color Palette Conversion]]
+
+* [[Quantization and Dithering | Color Quantization and Dithering]]
